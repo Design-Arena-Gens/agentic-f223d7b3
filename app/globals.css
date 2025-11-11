@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 font-body antialiased;
+}
+
+a {
+  @apply text-dusk-300 hover:text-dusk-100 transition-colors;
+}
+
+main {
+  @apply min-h-screen;
+}
